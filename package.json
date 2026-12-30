@@ -1,0 +1,35 @@
+{
+  "name": "terrasleuth",
+  "version": "1.0.0",
+  "description": "A responsive, single-page web application for detecting and analyzing multi-decadal trends, environmental shifts, and climate changepoints across planetary systems.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && node scripts/sync-pages.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/arjid200/TerraSleuth.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/arjid200/TerraSleuth/issues"
+  },
+  "homepage": "https://github.com/arjid200/TerraSleuth#readme",
+  "dependencies": {
+    "animejs": "^5.1.0",
+    "framer-motion": "^15.0.4",
+    "lucide-react": "^1.97.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/plugin-react": "^6.4.0",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.6"
+  }
+}

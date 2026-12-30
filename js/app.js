@@ -506,13 +506,13 @@ const App = (() => {
             display: false
           },
           tooltip: {
-            backgroundColor: 'rgba(17, 24, 39, 0.95)',
-            titleColor: '#F8FAFC',
-            bodyColor: '#CBD5E1',
-            borderColor: 'rgba(56, 189, 248, 0.4)',
+            backgroundColor: 'rgba(12, 16, 24, 0.96)',
+            titleColor: '#F2F4F8',
+            bodyColor: '#C5CEDB',
+            borderColor: 'rgba(56, 189, 248, 0.35)',
             borderWidth: 1,
             padding: 12,
-            titleFont: { family: 'Plus Jakarta Sans', weight: 'bold', size: 13 },
+            titleFont: { family: 'Space Grotesk', weight: '600', size: 13 },
             bodyFont: { family: 'JetBrains Mono', size: 12 },
             callbacks: {
               label: (ctx) => {
@@ -608,7 +608,7 @@ const App = (() => {
       {
         label: `Sen's Trendline (${sen.slopePerDecade >= 0 ? '+' : ''}${sen.slopePerDecade.toFixed(2)} ${unit}/dec)`,
         data: slopeLineData,
-        borderColor: 'rgba(251, 113, 133, 0.85)',
+        borderColor: 'rgba(249, 115, 22, 0.9)',
         borderDash: [5, 5],
         borderWidth: 2,
         pointRadius: 0,
@@ -645,8 +645,8 @@ const App = (() => {
     state.chart.options.scales.y.title = {
       display: true,
       text: `${meta.label} (${unit})`,
-      color: '#94A3B8',
-      font: { family: 'Plus Jakarta Sans', size: 11, weight: '600' }
+      color: '#8894A7',
+      font: { family: 'Inter', size: 11, weight: '600' }
     };
 
     state.chart.update();
