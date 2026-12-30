@@ -13,12 +13,28 @@ if (!fs.existsSync(distHtml)) {
 }
 
 let html = fs.readFileSync(distHtml, 'utf8');
-// Adjust relative asset paths from dist/src/app.html (../assets/) to root (./assets/)
+// Adjust relative asset paths from dist/src/app.html (../assets/) to ./assets/
 html = html.replace(/\.\.\/assets\//g, './assets/');
+
+// 1. Sync to root for GitHub Pages (serving from /)
 fs.writeFileSync(rootHtml, html, 'utf8');
 
 if (fs.existsSync(rootAssets)) {
   fs.rmSync(rootAssets, { recursive: true, force: true });
 }
 fs.cpSync(distAssets, rootAssets, { recursive: true });
-console.log('Synced dist build to root index.html and ./assets/');
+
+// 2. Also populate dist/index.html and dist/data/ for Vercel Vite auto-detection
+const distRootHtml = path.join(root, 'dist', 'index.html');
+fs.writeFileSync(distRootHtml, html, 'utf8');
+
+const rootData = path.join(root, 'data');
+const distData = path.join(root, 'dist', 'data');
+if (fs.existsSync(rootData)) {
+  if (fs.existsSync(distData)) {
+    fs.rmSync(distData, { recursive: true, force: true });
+  }
+  fs.cpSync(rootData, distData, { recursive: true });
+}
+
+console.log('Synced dist build to root (GitHub Pages) and dist/index.html (Vercel)');
