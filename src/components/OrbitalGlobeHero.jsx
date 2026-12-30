@@ -267,9 +267,9 @@ export function OrbitalGlobeHero({ caseFiles, activeCaseId, onSelectCase, onEnte
         }}
       />
 
-      <div className="relative z-10 mx-auto grid w-full max-w-[1600px] grid-cols-1 items-center gap-8 px-6 py-14 lg:grid-cols-12 lg:px-12">
+      <div className="relative z-10 mx-auto grid w-full max-w-[1600px] grid-cols-1 items-center gap-6 px-6 py-9 sm:gap-8 sm:py-14 lg:grid-cols-12 lg:px-12">
         {/* Left Editorial Column */}
-        <div className="lg:col-span-6 flex flex-col gap-6">
+        <div className="lg:col-span-6 flex flex-col gap-4 sm:gap-5">
           <div className="hero-fade-item inline-flex w-fit items-center gap-2.5 rounded-full border border-white/15 bg-white/[0.04] px-3.5 py-1.5 backdrop-blur-md">
             <span className="h-2 w-2 rounded-full bg-[#B4FF39] shadow-[0_0_10px_#B4FF39]" />
             <span className="font-mono-tabular text-[11px] uppercase tracking-[0.14em] text-[#F0EFEA]/90">
@@ -277,7 +277,7 @@ export function OrbitalGlobeHero({ caseFiles, activeCaseId, onSelectCase, onEnte
             </span>
           </div>
 
-          <h1 className="font-display text-[clamp(2.15rem,4.4vw,4.3rem)] font-extrabold leading-[0.95] tracking-[-0.04em] text-[#F0EFEA]">
+          <h1 className="font-display text-[clamp(1.75rem,3.6vw,3.65rem)] font-bold leading-[1.0] tracking-[-0.03em] text-[#F0EFEA]">
             <span className="block overflow-y-hidden">
               <span className="hero-reveal-line block">PLANETARY</span>
             </span>
@@ -289,7 +289,7 @@ export function OrbitalGlobeHero({ caseFiles, activeCaseId, onSelectCase, onEnte
             </span>
           </h1>
 
-          <p className="hero-fade-item max-w-[52ch] text-base leading-relaxed text-[#949BA8] sm:text-lg">
+          <p className="hero-fade-item max-w-[50ch] text-sm leading-relaxed text-[#949BA8] sm:text-base">
             Uncover multi-decadal climate shifts, abrupt regime breaks, and statistical changepoints across 40 years of NASA Earth observations.
           </p>
 
@@ -349,7 +349,7 @@ export function OrbitalGlobeHero({ caseFiles, activeCaseId, onSelectCase, onEnte
             />
           </svg>
 
-          <div className="relative h-[380px] w-full max-w-[560px] sm:h-[490px]">
+          <div className="relative h-[300px] w-full max-w-[540px] sm:h-[470px]">
             <canvas
               ref={canvasRef}
               onPointerDown={handlePointerDown}
